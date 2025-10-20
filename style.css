@@ -1,0 +1,444 @@
+@font-face{
+    font-family:"persona";
+    src: url(fonts/Markin-LT-Ultra-Bold.ttf) format('truetype');
+}
+body{
+    font-family:"persona",sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+header{
+    background: rgb(121, 6, 6);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+header .img-head{
+    width: 70px;
+    height: auto;
+    margin: 0;
+    margin-right: 20px;
+}
+header h1{
+    font-size: 25px;
+    text-align: left;
+}
+.identitas{
+    text-align: left;
+}
+nav{
+    margin-left: auto;
+    height: 60px;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    position: relative;
+    margin: 0 15px;
+}
+nav ul li a{
+    color: rgb(245, 188, 188);
+    text-shadow: #3d3a3a 2px 2px 6px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: block;
+    transition: all 0.2s linear;
+}
+nav ul li a:hover{
+    background: rgba(22, 10, 113, 0.785);
+    border-radius: 5px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+nav ul li ul{
+    display: none;
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: rgb(63, 56, 56);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 5px;
+}
+nav ul li ul li{
+    margin: 0;
+    width: 150px;
+}
+nav ul li ul li a{
+    padding: 10px;
+    font-weight: normal;
+}
+nav ul li:hover ul{
+    display: block;
+}
+.banner{
+    background-image: url(pics/sman3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 500px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.penyambut{
+    color: rgb(255, 255, 255);
+    font-size: 36px;
+    text-align: center;
+    text-shadow: #000 2px 2px 6px;
+    margin: 0;
+    border-radius: 10px;
+    animation: penyambut 4s ease;
+    transform: translateY(y);
+    position: relative;
+    transition: all 0.3s linear;
+    padding: 8px;
+}
+.penyambut:hover {
+    color: rgba(205, 34, 34, 0.764);
+    cursor: crosshair;
+}
+@keyframes penyambut{
+    0%{
+        bottom: -100px;
+        opacity: 0;
+    }
+    100%{
+        bottom: 0px;
+        opacity: 1;
+    }
+}
+
+main{
+    display: flex;
+    background: rgb(172, 171, 171);
+    padding: 70px;
+    height: 220px;
+}
+.berita-beranda{
+    justify-content: space-evenly;
+    text-align: center;
+    margin: 20px auto;
+}
+.beranda{
+    line-height: 20px;
+    margin: 20px;
+    flex: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+section{
+    line-height: 20px;
+    margin: 20px;
+    flex: 4px;
+    align-items: center;
+    justify-content: center;
+}
+section article:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+section article{
+    background-color: rgb(173, 155, 155);
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(51, 1, 1, 0.712);
+    font-size: 12pt;
+    padding: 20px;
+    min-width: 500px;
+    max-width: 500px;
+    margin-bottom: 15px;
+     transition: transform 0.2s ease, box-shadow 0.2 ease; 
+}
+
+aside{
+    background-color: rgb(223, 223, 97);
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 20px;
+    height: 100px;
+    line-height: 16px;
+    box-shadow: 0 15px 20px rgba(0,0,0,0.5);
+}
+footer {
+    background: #19397e;
+    color: white;
+    padding: 30px;
+    margin: 0 0;
+    margin-top: 20px;
+}
+.footer-bottom {
+    background: #232323;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 0px;
+    font-size: 0.9em;
+}
+.tautan a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    line-height: 2.6;
+}
+.tautan .tautext:hover {
+    text-decoration: underline;
+}
+.tautan img {
+    width: 40px;
+    vertical-align: middle;
+    margin-right: 1px;
+}
+.tautan .tiga_logo {
+    height: 40px;
+    vertical-align: middle;
+    margin-right: 1px;
+}
+.sambutan{
+    background: rgb(172, 171, 171);
+    margin: 0;
+    padding: 70px;
+    height: 700px;
+    justify-items: center;
+}
+.sambutan h1{
+    text-align: center;
+}
+.sambutan article{
+    min-width: 700px;
+    max-width: 700px;
+}
+.foto-kepsek{
+    max-width: 300px;
+    max-height: 400px;
+}
+
+/* Berita */
+.berita {
+    margin-top: 150px;
+    padding: 20px;
+    margin: 0;
+    height: 1200px;
+}
+.berlangsung{
+    display: block;
+}
+.judul-berlangsung{
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 20pt;
+    text-shadow:#ffffff 2px 2px 6px;
+}
+.berita-section-aktif {
+  display: block;
+  opacity: 1;
+  padding-bottom: 60px;
+}
+.berita-baris {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.berita-box {
+  background: rgb(173, 155, 155);
+  border: 1px solid #270101;
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: -5px 15px 30px rgba(16,24,40, 0.15);
+  text-align: justify;
+    transition: all 0.3s linear;
+}
+.berita-box:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.berita-box img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  max-width: 600px;
+  max-height: 600px;
+}
+.diposting {
+    font-size: 12px;
+    color: var(--abu);
+    margin-bottom: 8px;
+    font-style: italic;
+}
+
+/* Halaman kontak */
+.kontak {
+    margin-top: 50px;
+    padding: 20px;
+    margin: 0;
+    height: 700px;
+    display: block;
+}
+.kontak-judul {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.yapping {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.contact-form {
+  background: rgb(173, 155, 155);
+  border: 1px solid #e6eef8;
+  padding: 30px 40px;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 0 auto 50px;
+  box-shadow: -5px 15px 30px rgba(16,24,40, 0.1);
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: bold;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #5a0404;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-family: inherit;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  border-color: #f1022a;
+  box-shadow: 0 0 8px rgba(43, 108, 176, 0.2);
+  outline: none;
+}
+
+.contact-form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: rgba(219, 11, 11, 0.9);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:  0.3s, transform 0.2s;
+}
+
+.contact-form button:hover {
+  background: rgb(83, 4, 4);
+  transform: translateY(-2px);
+}
+
+/*visi&misi*/
+.visimisi{
+    margin-top: 150px;
+    padding: 20px;
+    margin: 0;
+    height: 700px;
+}
+.visimisi-section{
+    display: block;
+    text-align: center;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.tabel-visimisi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.judul-visimisi{
+    text-align: center;
+    border-bottom: 5px solid rgb(66, 3, 16);
+    padding: 40px;
+    font-size: 50pt;
+    text-shadow:#000 2px 2px 6px;
+    color: #f1022a;
+}
+.isi-visimisi{
+    padding:20px;
+    text-align: center;
+}
+.artikel-visimisi{
+    background-color: rgb(173, 155, 155);
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(51, 1, 1, 0.712);
+    font-size: 12pt;
+    padding: 20px;
+    max-width: 800px;
+    max-height: 800px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/*sejarah*/
+.sejarah{
+    margin-top: 150px;
+    padding: 20px;
+    margin: 0;
+    height: 1700px;
+}
+.sejarah-section{
+    display: block;
+    text-align: center;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.tabel-sejarah{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.judul-sejarah{
+    text-align: center;
+    border-bottom: 5px solid rgb(66, 3, 16);
+    padding: 40px;
+    font-size: 50pt;
+    text-shadow:#000 2px 2px 6px;
+    color: #f1022a;
+}
+.artikel-sejarah{
+    background-color: rgb(173, 155, 155);
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(51, 1, 1, 0.712);
+    font-size: 12pt;
+    padding: 20px;
+    max-width: 1000px;
+    max-height: 1400px;
+    margin-bottom: 15px;
+}
+.foto-sejarah{
+    width: 400px;
+}
+.hehehe{
+    text-align: left;
+}
+.sejarah-list{
+    text-align: left;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semantic</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="icon" type="image/x-icon" href="pics/logo sman 3 bdg.png">
+</head>
+
+<body>
+
+    <!--Bagian Header-->
+    <header>
+        <div class="identitas"></div>
+        <a href="index.html"><img src="pics/logo sman 3 bdg.png" alt="logo sekolah" class="img-head"></a>
+            <h1>SMAN 3 Bandung</h1>
+        </div>
+
+    <!--Bagian Nav-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li>
+                <a href="#">Profil</a>
+                <ul>
+                    <li><a href="sejarah.html">Sejarah Sekolah</a></li>
+                    <li><a href="visi&misi.html">Visi & Misi</a></li>
+                    <li><a href="Guru&Staff.html">Guru & Staff</a></li>
+                </ul>
+            </li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main class="kontak">
+    <h2 class="kontak-judul">Hubungi Kami</h2>
+    <p class="yapping">Silakan isi form di bawah ini jika anda memiliki pertanyaan, saran, atau pesan kepada pihak sekolah.</p>
+
+    <form class="contact-form">
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan alamat email Anda" required>
+
+      <label for="pesan">Pesan / Pertanyaan</label>
+      <textarea id="pesan" name="pesan" rows="6" placeholder="Tulis pesan atau pertanyaan Anda..." required></textarea>
+
+      <button type="submit" onclick="alert('Data telah dikonfirmasi!'); ">Kirim</button>
+    </form>
+    </main>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2025 portal Siswa SMAN 3 Bandung</p>
+    </footer>
+</body>
+</html>
